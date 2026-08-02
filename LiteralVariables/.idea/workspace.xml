@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f54eb125-6007-4315-991d-7a8e94cb310f" name="Changes" comment="" />
+    <list default="true" id="89f5087f-8a59-47b7-90cb-d63160ffc68a" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -19,9 +19,9 @@
     </option>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
+  "associatedIndex": 4
 }]]></component>
-  <component name="ProjectId" id="3GIImwlaoacAA5kZXq3sM2LEBrX" />
+  <component name="ProjectId" id="3GQtsRej0UqWP1Y2ImL69gtIwQZ" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -32,16 +32,16 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "kotlin-language-version-configured": "true",
-    "onboarding.tips.debug.path": "G:/Spring/Projects/Dependency Injection/src/Main.java",
+    "onboarding.tips.debug.path": "G:/Spring/Projects/LiteralVariables/src/Main.java",
     "project.structure.last.edited": "Libraries",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2"
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
   }
 }]]></component>
   <component name="RunManager">
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
-      <module name="Dependency Injection" />
+      <module name="LiteralVariables" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -54,12 +54,23 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="f54eb125-6007-4315-991d-7a8e94cb310f" name="Changes" comment="" />
-      <created>1783652821020</created>
+      <changelist id="89f5087f-8a59-47b7-90cb-d63160ffc68a" name="Changes" comment="" />
+      <created>1783915828565</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1783652821020</updated>
+      <updated>1783915828565</updated>
     </task>
     <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>20</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
